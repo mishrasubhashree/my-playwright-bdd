@@ -1,0 +1,26 @@
+{
+  "name": "my-playwright-bdd",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node test-server.js",
+    "test": "cucumber-js",
+    "test:headed": "cross-env HEADED=true cucumber-js",
+    "test:debug": "cucumber-js --publish-quiet",
+    "test:report": "cucumber-js && npx playwright show-report"
+  },
+  "keywords": ["playwright", "bdd", "cucumber"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": "Playwright BDD testing framework with Cucumber",
+  "devDependencies": {
+    "@babel/core": "^7.23.0",
+    "@babel/register": "^7.23.0",
+    "@cucumber/cucumber": "^9.5.1",
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0",
+    "cross-env": "^10.1.0",
+    "playwright": "^1.58.2"
+  }
+}
